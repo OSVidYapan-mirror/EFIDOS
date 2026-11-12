@@ -48,7 +48,7 @@ fn main() -> Status {
 ███████████████████████
        EFIDOS 0.5.1     
 Merhaba bu UEFI uygulamasi OSVidYapan (eski adiyla WinuxWidYapan)
-tarafindan yazilmistir. OVEFI'ya hosgeldiniz ;)
+tarafindan yazilmistir. EFIDOS'a hosgeldiniz ;)
 Cikmak icin Delete tusuna basin
 EFI#:");
 

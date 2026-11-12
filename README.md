@@ -1,4 +1,4 @@
-# OVEFI
+# EFIDOS
 Skip over to README-EN to see Enligsh description
 ___
 ## README-TR
